@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/fernhollow-cafe/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/fernhollow-cafe/_next/static/chunks/03eb6o_t5l70s.js"
+e:"/site-gallery/fernhollow-cafe/_next/static/chunks/44u-9oyic4vzs.js"
+f:I[5500,["$4","$d","$e"],"Image"]
+10:I[22016,["$4","$d","$e"],""]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"container post","children":[["$","header",null,{"className":"post__head","children":[["$","p",null,{"className":"post__date","children":"Jun 2026"}],["$","h1",null,{"className":"display display--lg","children":"Inside the Tuesday compost run"}],["$","p",null,{"className":"post__lede","children":"Three kitchens, two bikes and a trailer: where the peelings go after the lunch rush."}]]}],["$","div",null,{"className":"photo post__cover","children":["$","$Lf",null,{"className":"photo__img","src":"/site-gallery/fernhollow-cafe/stock/potted-plant-white-1080.jpg","alt":"A leafy houseplant in a dark ceramic pot against a pale wall","width":1080,"height":810,"sizes":"(min-width: 900px) 900px, 92vw","priority":true}]}],["$","div",null,{"className":"post__body","children":[["$","p","0",{"children":"Every Tuesday afternoon, a trailer hitched to a cargo bike rolls out of Harbour Row with six green bins. It stops at Orchard Yard and Kiln Street, collects another nine, and finishes at a community garden four streets from the harbour."}],["$","p","1",{"children":"We keep a tally on the wall. In May the three kitchens sent 1,140 kilos of peelings, stems and coffee grounds. That is roughly the weight of a small car, which the team finds funnier than it should."}],["$","h2","2",{"children":"What gets left out"}],["$","p","3",{"children":"No cooked food, no bread and nothing in a compostable bag unless the garden says so. The sorting is done at the prep station, by the person holding the knife."}],["$","h2","4",{"children":"What comes back"}],["$","p","5",{"children":"In spring the garden sends us a crate of soil for the herb boxes on the Harbour Row patio. It is not a perfect loop, but it is a visible one."}]]}],["$","p",null,{"className":"post__back","children":["$","$L10",null,{"className":"btn btn--link","href":"/journal","children":"Back to all field notes"}]}]]}],[["$","script","script-0",{"src":"/site-gallery/fernhollow-cafe/_next/static/chunks/44u-9oyic4vzs.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"the-tuesday-compost-run","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"journal","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Inside the Tuesday compost run | Fernhollow"}],["$","meta","1",{"name":"description","content":"Three kitchens, two bikes and a trailer: where the peelings go after the lunch rush."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Inside the Tuesday compost run | Fernhollow"}],["$","meta","4",{"property":"og:description","content":"Three kitchens, two bikes and a trailer: where the peelings go after the lunch rush."}],["$","meta","5",{"property":"og:site_name","content":"Fernhollow"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Inside the Tuesday compost run | Fernhollow"}],["$","meta","9",{"name":"twitter:description","content":"Three kitchens, two bikes and a trailer: where the peelings go after the lunch rush."}],["$","link","10",{"rel":"icon","href":"/site-gallery/fernhollow-cafe/favicon.svg"}],["$","$L19","11",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"M8r9kXf8JFbYsVZOw6xVV"}
+13:null
+1c:true
+9:300
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

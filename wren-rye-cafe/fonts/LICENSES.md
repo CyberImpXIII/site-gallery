@@ -1,0 +1,2 @@
+- Lora: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/lora/v/5.3.1
+- Mulish: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/mulish/v/5.3.1

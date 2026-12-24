@@ -1,0 +1,5 @@
+:HL["/site-gallery/fennimore-bakery/_next/static/chunks/3t5t1al0be0o1.css","style"]
+:HL["/site-gallery/fennimore-bakery/stock/baguettes-bundle-1080.jpg","image",{"imageSrcSet":"/site-gallery/fennimore-bakery/stock/baguettes-bundle-420.jpg 420w, /site-gallery/fennimore-bakery/stock/baguettes-bundle-1080.jpg 1080w","imageSizes":"(min-width: 900px) 62vw, 100vw","fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":128}]]
+1:[["children",{"s":"(site)","c":"$Q2"}]]
+0:{"b":"F_xcAGeen6rqQain8VEce","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

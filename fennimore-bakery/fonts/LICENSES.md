@@ -1,0 +1,4 @@
+- Young Serif: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/young-serif/v/5.3.1
+- Figtree: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/figtree/v/5.3.1
+- Lora: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/lora/v/5.3.1
+- Mulish: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/mulish/v/5.3.1

@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "id": "cocoa-buns",
+      "category": "pastry",
+      "tags": [
+        "buns",
+        "cocoa",
+        "tray"
+      ],
+      "alt": "Rows of cocoa-dusted buns on a baking tray",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#90583c",
+      "photographer": "Fumikas Sagisavas",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_dirty_pastry_buns.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "cocoa-buns-420.jpg",
+        "1080": "cocoa-buns-1080.jpg"
+      }
+    },
+    {
+      "id": "walnut-brioche",
+      "category": "pastry",
+      "tags": [
+        "brioche",
+        "walnut",
+        "sliced"
+      ],
+      "alt": "A sliced walnut brioche loaf on a plate",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#ad7e56",
+      "photographer": "Fumikas Sagisavas",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walnut_brioche.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "walnut-brioche-420.jpg",
+        "1080": "walnut-brioche-1080.jpg"
+      }
+    },
+    {
+      "id": "apple-cake-ice-cream",
+      "category": "cake",
+      "tags": [
+        "cake",
+        "apple",
+        "ice cream",
+        "gingham"
+      ],
+      "alt": "A slice of apple cake topped with vanilla ice cream on a gingham cloth",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1280,
+      "avg": "#a69789",
+      "photographer": "W.carter",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "apple-cake-ice-cream-420.jpg",
+        "1080": "apple-cake-ice-cream-1080.jpg"
+      }
+    },
+    {
+      "id": "chocolate-cake-slice",
+      "category": "cake",
+      "tags": [
+        "cake",
+        "chocolate",
+        "plate",
+        "cocoa"
+      ],
+      "alt": "A slice of layered chocolate cake on a white plate with cocoa dust",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1306,
+      "avg": "#cfc6c5",
+      "photographer": "Daria YakovlevaMinor edits made by Subsidiary account",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "chocolate-cake-slice-420.jpg",
+        "1080": "chocolate-cake-slice-1080.jpg"
+      }
+    },
+    {
+      "id": "cookie-stack",
+      "category": "cake",
+      "tags": [
+        "cookies",
+        "chocolate chip",
+        "stack"
+      ],
+      "alt": "A stack of three chocolate chip cookies",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1280,
+      "avg": "#8e6e5c",
+      "photographer": "Lisa Fotios",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cookie_stack.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "cookie-stack-420.jpg",
+        "1080": "cookie-stack-1080.jpg"
+      }
+    },
+    {
+      "id": "milk-cookies",
+      "category": "cake",
+      "tags": [
+        "cookies",
+        "milk"
+      ],
+      "alt": "Cookies beside a glass of milk",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1280,
+      "avg": "#a07e63",
+      "photographer": "Picdrome Public Domain Pictures",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milk_and_chocolate_chip_cookies_(6858180551).jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "milk-cookies-420.jpg",
+        "1080": "milk-cookies-1080.jpg"
+      }
+    },
+    {
+      "id": "cookies-board",
+      "category": "cake",
+      "tags": [
+        "cookies",
+        "chocolate chunks",
+        "board"
+      ],
+      "alt": "Chocolate chip cookies and chocolate chunks on a cutting board",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#908173",
+      "photographer": "Mshuang2",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_on_cutting_board.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "cookies-board-420.jpg",
+        "1080": "cookies-board-1080.jpg"
+      }
+    },
+    {
+      "id": "pastry-roller-vintage",
+      "category": "process",
+      "tags": [
+        "pastry roller",
+        "vintage",
+        "tool"
+      ],
+      "alt": "A vintage pastry roller with a wooden handle on a white background",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#bdb9b3",
+      "photographer": "Juhele_CZ",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vintage_textured_rolling_pin_002.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "pastry-roller-vintage-420.jpg",
+        "1080": "pastry-roller-vintage-1080.jpg"
+      }
+    }
+  ]
+}

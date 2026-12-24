@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/fennimore-bakery/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/fennimore-bakery/_next/static/chunks/42ur18ooefoun.js"
+e:"/site-gallery/fennimore-bakery/_next/static/chunks/3fcn7jnjji5zz.js"
+f:I[8898,["$4","$d","$e"],"DemoForm"]
+10:I[10355,["$4","$d","$e"],"EnquiryForm"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section","contactCard-0",{"className":"block block--contactCard","style":{},"children":["$","div",null,{"className":"container contact-card","children":[["$","h1",null,{"className":"display display--lg","children":"Say hello"}],["$","p",null,{"children":"For orders, questions or a kind word: call, write or leave a message below. We answer between bakes."}],["$","ul",null,{"className":"contact-card__list","children":[["$","li",null,{"children":["$","a",null,{"href":"tel:5035550148","children":"(503) 555-0148"}]}],["$","li",null,{"children":["$","a",null,{"href":"mailto:hello@fennimore.example","children":"hello@fennimore.example"}]}],[]]}]]}]}],["$","section","enquiryForm-1",{"className":"block block--enquiryForm","style":{},"children":["$","div",null,{"className":"container enquiry","children":[["$","header",null,{"className":"enquiry__head","children":[["$","h2",null,{"className":"display display--lg display--rule","children":"Leave a message"}],["$","p",null,{"children":"Wholesale and press questions are welcome too."}]]}],["$","$Lf",null,{"children":["$","$L10",null,{"kind":"contact","fields":[{"name":"name","label":"Name","autoComplete":"name","maxLength":200,"required":true},{"name":"email","label":"Email","type":"email","autoComplete":"email","maxLength":200,"required":true},{"name":"message","label":"Message","type":"textarea","wide":true,"required":true,"maxLength":5000,"rows":5}],"doneMessage":"Thank you. We will reply within one working day.","submitLabel":"Send the message"}]}]]}]}]],[["$","script","script-0",{"src":"/site-gallery/fennimore-bakery/_next/static/chunks/3fcn7jnjji5zz.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"contact","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"pages","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Say hello | Fennimore"}],["$","meta","1",{"name":"description","content":"Phone, email and a message form for Fennimore."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Say hello | Fennimore"}],["$","meta","4",{"property":"og:description","content":"Phone, email and a message form for Fennimore."}],["$","meta","5",{"property":"og:site_name","content":"Fennimore"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Say hello | Fennimore"}],["$","meta","10",{"name":"twitter:description","content":"Phone, email and a message form for Fennimore."}],["$","link","11",{"rel":"icon","href":"/site-gallery/fennimore-bakery/favicon.svg"}],["$","$L19","12",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"F_xcAGeen6rqQain8VEce"}
+13:null
+1c:true
+9:300
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

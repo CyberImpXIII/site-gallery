@@ -1,0 +1,38 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/wren-rye-cafe/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/wren-rye-cafe/_next/static/chunks/3j_p8dh7pz6-k.js"
+e:"/site-gallery/wren-rye-cafe/_next/static/chunks/0ywrnh0yh179y.js"
+f:I[5500,["$4","$d","$e"],"Image"]
+10:I[8898,["$4","$d","$e"],"DemoForm"]
+11:I[10355,["$4","$d","$e"],"EnquiryForm"]
+18:"ViewportBoundary"
+19:I[97367,["$4"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$4"],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section","textBlock-0",{"className":"block block--textBlock","style":{},"children":["$","div",null,{"className":"container text-block text-block--left","children":[["$","p",null,{"className":"eyebrow eyebrow--rule","children":"Group orders"}],["$","h1",null,{"className":"display display--lg","children":"Breakfast and lunch for a crowd"}],[["$","p","0",{"children":"Trays, boxes and whole cakes for ten to eighty people. Collect from Alder Street or Millrace, or we bring it to you within Eastbrook."}]],["$","a",null,{"className":"btn","href":"#enquire","children":["Start an enquiry","$undefined"]}]]}]}],["$","section","imageText-1",{"className":"block block--imageText","style":{},"children":["$","div",null,{"className":"container image-text image-text--right","children":[["$","div",null,{"className":"image-text__images","children":[["$","div","/site-gallery/wren-rye-cafe/stock/cookie-stack-1080.jpg0",{"className":"photo","children":["$","$Lf",null,{"className":"photo__img","src":"/site-gallery/wren-rye-cafe/stock/cookie-stack-1080.jpg","alt":"A stack of three chocolate chip cookies on a wooden table","width":1080,"height":720,"sizes":"(min-width: 900px) 50vw, 92vw"}]}]]}],["$","div",null,{"className":"image-text__text","children":[["$","h2",null,{"className":"display display--lg","children":"Trays and boxes"}],[["$","p","0",{"children":"Mixed pastry trays, sandwich platters and boxed lunches with a salad, a sandwich and something sweet. Every box is labelled with what is in it."}]],null]}]]}]}],["$","section","imageText-2",{"className":"block block--imageText","style":{},"children":["$","div",null,{"className":"container image-text image-text--left","children":[["$","div",null,{"className":"image-text__images","children":[["$","div","/site-gallery/wren-rye-cafe/stock/milk-cookies-1080.jpg0",{"className":"photo","children":["$","$Lf",null,{"className":"photo__img","src":"/site-gallery/wren-rye-cafe/stock/milk-cookies-1080.jpg","alt":"Chocolate chip cookies beside a glass of milk","width":1080,"height":720,"sizes":"(min-width: 900px) 50vw, 92vw"}]}]]}],["$","div",null,{"className":"image-text__text","children":[["$","h2",null,{"className":"display display--lg","children":"Morning meetings"}],[["$","p","0",{"children":"Coffee in flasks, milk on the side, and a tray of buns and cookies, ready by eight. Cups and napkins come with it."}]],null]}]]}]}],["$","section","enquiryForm-3",{"id":"enquire","className":"block block--enquiryForm","style":{},"children":["$","div",null,{"className":"container enquiry","children":[["$","header",null,{"className":"enquiry__head","children":[["$","h2",null,{"className":"display display--lg","children":"Tell us about the order"}],["$","p",null,{"children":"The date, the headcount and anything we should know. We answer within a working day."}]]}],["$","$L10",null,{"children":["$","$L11",null,{"kind":"catering","fields":[{"name":"name","label":"Name","autoComplete":"name","maxLength":200,"required":true},{"name":"email","label":"Email","type":"email","autoComplete":"email","maxLength":200,"required":true},{"name":"phone","label":"Phone","type":"tel","autoComplete":"tel","maxLength":60},{"name":"eventType","label":"What are you planning?","type":"select","options":["Morning meeting","Office lunch","Celebration cake","Something else"]},{"name":"date","label":"Date","type":"date"},{"name":"guests","label":"Number of guests","type":"number","min":1,"max":2000},{"name":"message","label":"Tell us about it","type":"textarea","wide":true,"required":true,"maxLength":5000,"rows":5}],"submitLabel":"Send the details"}]}]]}]}],["$","section","faq-4",{"id":"questions","className":"block block--faq","style":{},"children":["$","div",null,{"className":"container faq","children":[["$","h2",null,{"className":"display display--lg","children":"Before you order"}],["$","div",null,{"className":"faq__list","children":[["$","details","How far ahead should we order?",{"className":"faq__item","children":[["$","summary",null,{"children":"How far ahead should we order?"}],["$","p",null,{"children":"Two working days for trays and boxes, a week for a celebration cake. Ask anyway if it is sooner."}]]}],["$","details","Do you deliver?",{"className":"faq__item","children":["$L12","$L13"]}],"$L14"]}]]}]}]],["$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"groups","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"pages","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Group orders | Wren & Rye"}],["$","meta","1",{"name":"description","content":"Pastry trays, boxed lunches and cakes for groups. Placeholder copy."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Group orders | Wren & Rye"}],["$","meta","4",{"property":"og:description","content":"Pastry trays, boxed lunches and cakes for groups. Placeholder copy."}],["$","meta","5",{"property":"og:site_name","content":"Wren & Rye"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Group orders | Wren & Rye"}],["$","meta","9",{"name":"twitter:description","content":"Pastry trays, boxed lunches and cakes for groups. Placeholder copy."}],["$","link","10",{"rel":"icon","href":"/site-gallery/wren-rye-cafe/mark.svg","type":"image/svg+xml"}],["$","$L1d","11",{}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$9"}},"a":"$@1f","u":"$@20","b":"8xR86HTTkBdMnzVWz88b_"}
+21:I[97367,["$4"],"OutletBoundary"]
+12:["$","summary",null,{"children":"Do you deliver?"}]
+13:["$","p",null,{"children":"Within Eastbrook, on weekdays, for orders of twenty people or more."}]
+14:["$","details","Can you label allergens?",{"className":"faq__item","children":[["$","summary",null,{"children":"Can you label allergens?"}],["$","p",null,{"children":"Every item is labelled V, VG, GF, DF or N. Tell us about serious allergies and we pack those portions separately."}]]}]
+15:["$","script","script-0",{"src":"/site-gallery/wren-rye-cafe/_next/static/chunks/0ywrnh0yh179y.js","async":true}]
+16:["$","$L21",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+20:true
+9:300
+22:null
+9:C
+1f:0
+b:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+17:"$undefined"

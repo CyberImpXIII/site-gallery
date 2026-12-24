@@ -1,0 +1,74 @@
+[
+  {
+    "id": "baguettes-bundle",
+    "photographer": "cocoparisienne",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baguette-246424.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A bundle of golden baguettes standing upright"
+  },
+  {
+    "id": "sourdough-board",
+    "photographer": "Nutrition, Food Safety & Health",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sliced_loaf_of_sourdough_bread.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A rustic sourdough loaf cut open on a black board"
+  },
+  {
+    "id": "bread-cast-iron",
+    "photographer": "Nutrition, Food Safety & Health",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dutch_Oven_Sourdough_Bread_4.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Seeded bread loaves on baking paper beside cast-iron pans"
+  },
+  {
+    "id": "bread-roll-plate",
+    "photographer": "Fructibus",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohsawa_bread_dough_2.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A round wholegrain bread roll on a white plate on a wooden table"
+  },
+  {
+    "id": "baguette-plate",
+    "photographer": "Andy Li",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork,_pistachio_and_apricot_terrine_with_sliced_baguette.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Sliced baguette with salad and pickled onion on a plate beside a cup of coffee"
+  },
+  {
+    "id": "bagel-salmon",
+    "photographer": "Funknendai",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montreal_bagel_with_lox.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A sesame bagel filled with smoked salmon on checked paper"
+  },
+  {
+    "id": "egg-salad-sandwich",
+    "photographer": "Ocdp",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_Sandwich_001.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Egg salad sandwiches cut in halves on a white plate"
+  },
+  {
+    "id": "rye-cheese-toast",
+    "photographer": "Miscellaneous contributor",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Sandwich_with_Rye_Bread.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A rye bread sandwich cut in half on a patterned plate with a glass of milk"
+  }
+]

@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/larkhill-roasters/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/larkhill-roasters/_next/static/chunks/2hj_mwqnl8cot.js"
+e:"/site-gallery/larkhill-roasters/_next/static/chunks/274imscbeedt1.js"
+f:"/site-gallery/larkhill-roasters/_next/static/chunks/3phur07rqvmwr.js"
+10:I[76858,["$4","$d","$e","$f"],"ContactForm"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"page","children":[false,[["$","div","0",{"className":"block block--pageHeader","style":{},"children":["$","section",null,{"className":"page-header","children":["$","div",null,{"className":"container page-header__inner","children":[["$","p",null,{"className":"eyebrow","children":"Jobs"}],["$","h1",null,{"className":"page-title","children":"Work at Larkhill"}],["$","p",null,{"className":"lede","children":"We hire kind people and teach the coffee. Roles open on the bars and at the roastery through the year."}]]}]}]}],["$","div","1",{"className":"block block--valueProps","style":{},"children":["$","section",null,{"className":"section value-props","children":["$","div",null,{"className":"container","children":["$undefined",["$","div",null,{"className":"value-props__grid","children":[["$","div","0",{"className":"value","children":[["$","svg",null,{"className":"icon","viewBox":"0 0 48 48","width":"48","height":"48","fill":"none","stroke":"currentColor","strokeWidth":"2.2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M8 16h26v12a10 10 0 0 1-10 10h-6a10 10 0 0 1-10-10zM34 20h4a5 5 0 0 1 0 10h-4M14 6c-2 3 2 4 0 7M22 6c-2 3 2 4 0 7"}]}],["$","h2",null,{"children":"Bar"}],["$","p",null,{"children":"Paid training, a tasting every Monday and a bag on your shelf each week."}]]}],["$","div","1",{"className":"value","children":[["$","svg",null,{"className":"icon","viewBox":"0 0 48 48","width":"48","height":"48","fill":"none","stroke":"currentColor","strokeWidth":"2.2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M24 6c2 8 11 11 11 22a11 11 0 0 1-22 0c0-5 3-7 4-11 3 2 4 4 4 7 3-4 4-10 3-18z"}]}],["$","h2",null,{"children":"Roastery"}],["$","p",null,{"children":"Roasting, cupping and packing. Early starts, a good radio."}]]}],["$","div","2",{"className":"value","children":[["$","svg",null,{"className":"icon","viewBox":"0 0 48 48","width":"48","height":"48","fill":"none","stroke":"currentColor","strokeWidth":"2.2","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":true,"children":["$","path",null,{"d":"M10 38C8 20 20 8 40 8c0 20-12 32-30 30zM10 38l16-16"}]}],["$","h2",null,{"children":"Everything else"}],["$","p",null,{"children":"Dispatch, wholesale support and the small crew that keeps it running."}]]}]]}]]}]}]}],["$","div","2",{"id":"apply","className":"block block--formBlock","style":{},"children":["$","section",null,{"className":"section","children":["$","div",null,{"className":"container form-block","children":[["$","div",null,{"children":[["$","h2",null,{"className":"section-heading section-heading--left","children":"Say hello"}],["$","p",null,{"className":"lede","children":"Tell us who you are and what you would like to do. A CV helps but is not required."}]]}],["$","$L10",null,{"subjects":["Bar","Roastery","Dispatch","Other"],"submitLabel":"Send","source":"careers"}]]}]}]}]]]}],[["$","script","script-0",{"src":"/site-gallery/larkhill-roasters/_next/static/chunks/3phur07rqvmwr.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"careers","s":["block-library"]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"pages","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Jobs – Larkhill Coffee Roasters"}],["$","meta","1",{"name":"description","content":"Roles on the bar, at the roastery and in dispatch."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Jobs – Larkhill Coffee Roasters"}],["$","meta","4",{"property":"og:description","content":"Roles on the bar, at the roastery and in dispatch."}],["$","meta","5",{"property":"og:site_name","content":"Larkhill Coffee Roasters"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Jobs – Larkhill Coffee Roasters"}],["$","meta","9",{"name":"twitter:description","content":"Roles on the bar, at the roastery and in dispatch."}],["$","link","10",{"rel":"icon","href":"/site-gallery/larkhill-roasters/brand/mark.svg"}],["$","$L19","11",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"BsYZNYwgjJKerAKseAh4z"}
+13:null
+1c:true
+9:300
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

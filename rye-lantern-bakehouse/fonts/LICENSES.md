@@ -1,0 +1,2 @@
+- Literata: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/literata/v/5.3.1
+- Figtree: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/figtree/v/5.3.1

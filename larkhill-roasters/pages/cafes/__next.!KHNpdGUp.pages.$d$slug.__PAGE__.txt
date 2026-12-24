@@ -1,0 +1,37 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/larkhill-roasters/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/larkhill-roasters/_next/static/chunks/2hj_mwqnl8cot.js"
+e:"/site-gallery/larkhill-roasters/_next/static/chunks/274imscbeedt1.js"
+f:"/site-gallery/larkhill-roasters/_next/static/chunks/3phur07rqvmwr.js"
+10:I[22016,["$4","$d","$e","$f"],""]
+11:I[5500,["$4","$d","$e","$f"],"Image"]
+12:I[29705,["$4","$d","$e","$f"],"Locations"]
+17:"ViewportBoundary"
+18:I[97367,["$4"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"page","children":[false,[["$","div","0",{"className":"block block--hero","style":{},"children":["$","section",null,{"className":"hero-split hero-split--medium","children":["$","div",null,{"className":"container hero-split__grid","children":[["$","div",null,{"className":"hero-split__copy","children":[["$","p",null,{"className":"eyebrow","children":"Find us"}],["$","h1",null,{"className":"hero__title","children":"Four counters, one roaster"}],["$","p",null,{"className":"hero__text","children":"Each room has its own regulars and its own hours. All of them pour the same coffee."}],["$","div",null,{"className":"hero__actions","children":[["$","$L10",null,{"className":"btn btn--filled","href":"/pages/shop","children":"Pre-order a drink"}],null]}]]}],["$","div",null,{"className":"hero-split__media","children":[["$","$L11",null,{"className":"pic hero__img","src":"/site-gallery/larkhill-roasters/stock/latte-succulent-1080.jpg","alt":"A latte and a small succulent on a weathered wooden table","fill":true,"sizes":"(min-width: 900px) 50vw, 100vw","priority":true}],"$undefined"]}]]}]}]}],["$","div","1",{"className":"block block--locations","style":{},"children":["$","$L12",null,{"layout":"alternating","showOpenNow":true,"items":[{"name":"Kiln Street","tagline":"The roastery bar","blurb":"The roaster sits behind a glass wall at the back. Order at the long bar, watch a batch drop, and take home a bag from the last roast.","address":"Kiln Street, Port Alder","timezone":"America/Los_Angeles","hours":[{"days":["mon","tue","wed","thu","fri"],"open":"06:30","close":"15:00"},{"days":["sat","sun"],"open":"08:00","close":"15:30"}],"image":{"url":"/site-gallery/larkhill-roasters/stock/pour-over-bar-1080.jpg","alt":"A pour-over being brewed on a cafe bar, a kettle pouring into a paper filter over a glass carafe"},"ctaLabel":"Pre-order a drink","ctaHref":"/pages/shop"},{"name":"Harbour Row","tagline":"Window seats on the quay","blurb":"A narrow room with a bench along the glass. Busy at eight, quiet by ten, the slow bar runs all afternoon.","address":"Harbour Row, Port Alder","timezone":"America/Los_Angeles","hours":[{"days":["mon","tue","wed","thu","fri"],"open":"07:00","close":"17:00"},{"days":["sat","sun"],"open":"07:30","close":"17:00"}],"image":{"url":"/site-gallery/larkhill-roasters/stock/cappuccino-held-1080.jpg","alt":"Two hands holding a cappuccino with a tulip poured in the foam"},"ctaLabel":"Pre-order a drink","ctaHref":"/pages/shop"},{"name":"Birchgate","tagline":"A courtyard and a lot of plants","blurb":"Long tables, a covered courtyard and the fullest pastry case we have. Dogs welcome outside.","address":"Birchgate Lane, Port Alder","timezone":"America/Los_Angeles","hours":[{"days":["mon","tue","wed","thu","fri"],"open":"07:30","close":"16:00"},{"days":["sat","sun"],"open":"08:00","close":"17:00"}],"image":{"url":"/site-gallery/larkhill-roasters/stock/latte-succulent-1080.jpg","alt":"A latte with a heart in the foam beside a small succulent on a wooden table"},"ctaLabel":"See the bites","ctaHref":"/pages/menu"},{"name":"The Loft","tagline":"Tastings and evening classes","blurb":"Upstairs from the roastery: a cupping table, three grinders and a lot of spoons. Open for classes and the Friday tasting.","address":"Above Kiln Street, Port Alder","timezone":"America/Los_Angeles","hours":[{"days":["thu","fri"],"open":"17:00","close":"21:00"},{"days":["sat"],"open":"10:00","close":"13:00"}],"image":{"url":"/site-gallery/larkhill-roasters/stock/espresso-top-1080.jpg","alt":"A black coffee in a cup and saucer seen from above on a pale table"},"ctaLabel":"Book a class","ctaHref":"/pages/brewing-guides#classes"}]}]}],["$","div","2",{"className":"block block--ctaBand block--bg","style":{"--block-bg":"var(--c-sand)"},"children":["$","section",null,{"className":"cta-band","children":["$","div",null,{"className":"container cta-band__row","children":[["$","div",null,{"children":[["$","h2",null,{"className":"section-heading","children":"Rather drink it at home?"}],["$","p",null,{"className":"lede","children":"Bags go out the morning after each roast."}]]}],"$L13"]}]}]}]]]}],["$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"cafes","s":["block-library"]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"pages","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Find us – Larkhill Coffee Roasters"}],["$","meta","1",{"name":"description","content":"Four counters around Port Alder, with hours and what each one is good for."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Find us – Larkhill Coffee Roasters"}],["$","meta","4",{"property":"og:description","content":"Four counters around Port Alder, with hours and what each one is good for."}],["$","meta","5",{"property":"og:site_name","content":"Larkhill Coffee Roasters"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Find us – Larkhill Coffee Roasters"}],["$","meta","9",{"name":"twitter:description","content":"Four counters around Port Alder, with hours and what each one is good for."}],["$","link","10",{"rel":"icon","href":"/site-gallery/larkhill-roasters/brand/mark.svg"}],["$","$L1c","11",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$9"}},"a":"$@1e","u":"$@1f","b":"BsYZNYwgjJKerAKseAh4z"}
+20:I[97367,["$4"],"OutletBoundary"]
+13:["$","$L10",null,{"className":"btn btn--filled","href":"/pages/shop","children":"Buy a bag"}]
+14:["$","script","script-0",{"src":"/site-gallery/larkhill-roasters/_next/static/chunks/3phur07rqvmwr.js","async":true}]
+15:["$","$L20",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+1f:true
+9:300
+21:null
+9:C
+1e:0
+b:"$undefined"
+7:"$undefined"
+1d:"$undefined"
+16:"$undefined"

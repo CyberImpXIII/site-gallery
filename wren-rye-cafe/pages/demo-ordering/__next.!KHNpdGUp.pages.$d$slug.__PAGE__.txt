@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/wren-rye-cafe/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/wren-rye-cafe/_next/static/chunks/3j_p8dh7pz6-k.js"
+e:"/site-gallery/wren-rye-cafe/_next/static/chunks/0ywrnh0yh179y.js"
+f:I[22016,["$4","$d","$e"],""]
+10:I[97367,["$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section","textBlock-0",{"className":"block block--textBlock","style":{},"children":["$","div",null,{"className":"container text-block text-block--center","children":[["$","p",null,{"className":"eyebrow eyebrow--rule","children":"Demo site"}],["$","h1",null,{"className":"display display--lg","children":"Nothing to order here"}],[["$","p","0",{"children":"On a real café's site this button opens its ordering or gift-card service. Wren & Rye is invented, so there is nothing to buy and nothing was sent."}]],["$","$Lf",null,{"className":"btn","href":"/pages/menu","children":["Back to the menu","$undefined"]}]]}]}]],[["$","script","script-0",{"src":"/site-gallery/wren-rye-cafe/_next/static/chunks/0ywrnh0yh179y.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"demo-ordering","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"pages","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ordering is not part of the demo | Wren & Rye"}],["$","meta","1",{"name":"description","content":"Wren & Rye is an invented café: nothing can be ordered here."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Ordering is not part of the demo | Wren & Rye"}],["$","meta","4",{"property":"og:description","content":"Wren & Rye is an invented café: nothing can be ordered here."}],["$","meta","5",{"property":"og:site_name","content":"Wren & Rye"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Ordering is not part of the demo | Wren & Rye"}],["$","meta","9",{"name":"twitter:description","content":"Wren & Rye is an invented café: nothing can be ordered here."}],["$","link","10",{"rel":"icon","href":"/site-gallery/wren-rye-cafe/mark.svg","type":"image/svg+xml"}],["$","$L18","11",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"8xR86HTTkBdMnzVWz88b_"}
+12:null
+1b:true
+9:300
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"

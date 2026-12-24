@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cocoa-buns",
+    "photographer": "Fumikas Sagisavas",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_dirty_pastry_buns.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Rows of cocoa-dusted buns on a baking tray"
+  },
+  {
+    "id": "walnut-brioche",
+    "photographer": "Fumikas Sagisavas",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walnut_brioche.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A sliced walnut brioche loaf on a plate"
+  },
+  {
+    "id": "apple-cake-ice-cream",
+    "photographer": "W.carter",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A slice of apple cake topped with vanilla ice cream on a gingham cloth"
+  },
+  {
+    "id": "chocolate-cake-slice",
+    "photographer": "Daria YakovlevaMinor edits made by Subsidiary account",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A slice of layered chocolate cake on a white plate with cocoa dust"
+  },
+  {
+    "id": "cookie-stack",
+    "photographer": "Lisa Fotios",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cookie_stack.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A stack of three chocolate chip cookies"
+  },
+  {
+    "id": "milk-cookies",
+    "photographer": "Picdrome Public Domain Pictures",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milk_and_chocolate_chip_cookies_(6858180551).jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Cookies beside a glass of milk"
+  },
+  {
+    "id": "cookies-board",
+    "photographer": "Mshuang2",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_on_cutting_board.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Chocolate chip cookies and chocolate chunks on a cutting board"
+  },
+  {
+    "id": "pastry-roller-vintage",
+    "photographer": "Juhele_CZ",
+    "provider": "wikimedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vintage_textured_rolling_pin_002.jpg",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "A vintage pastry roller with a wooden handle on a white background"
+  }
+]

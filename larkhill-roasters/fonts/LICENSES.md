@@ -1,0 +1,3 @@
+- Literata: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/literata/v/5.3.1
+- Inter: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/inter/v/5.3.1
+- IBM Plex Mono: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/ibm-plex-mono/v/5.3.2

@@ -1,0 +1,4 @@
+- Literata: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/literata/v/5.3.1
+- Nunito Sans: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/nunito-sans/v/5.3.1
+- Lora: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/lora/v/5.3.1
+- Mulish: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/mulish/v/5.3.1

@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "id": "baguettes-bundle",
+      "category": "bread",
+      "tags": [
+        "baguette",
+        "golden",
+        "bakery"
+      ],
+      "alt": "A bundle of golden baguettes standing upright",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1280,
+      "avg": "#905d38",
+      "photographer": "cocoparisienne",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baguette-246424.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "baguettes-bundle-420.jpg",
+        "1080": "baguettes-bundle-1080.jpg"
+      }
+    },
+    {
+      "id": "sourdough-board",
+      "category": "bread",
+      "tags": [
+        "sourdough",
+        "loaf",
+        "rustic"
+      ],
+      "alt": "A rustic sourdough loaf cut open on a black board",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#8c6a43",
+      "photographer": "Nutrition, Food Safety & Health",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sliced_loaf_of_sourdough_bread.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "sourdough-board-420.jpg",
+        "1080": "sourdough-board-1080.jpg"
+      }
+    },
+    {
+      "id": "bread-cast-iron",
+      "category": "process",
+      "tags": [
+        "bread",
+        "cast iron",
+        "oven"
+      ],
+      "alt": "Seeded bread loaves on baking paper beside cast-iron pans",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#858075",
+      "photographer": "Nutrition, Food Safety & Health",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dutch_Oven_Sourdough_Bread_4.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "bread-cast-iron-420.jpg",
+        "1080": "bread-cast-iron-1080.jpg"
+      }
+    },
+    {
+      "id": "bread-roll-plate",
+      "category": "process",
+      "tags": [
+        "bread roll",
+        "plate",
+        "wood"
+      ],
+      "alt": "A round wholegrain bread roll on a white plate on a wooden table",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#8a6a5b",
+      "photographer": "Fructibus",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohsawa_bread_dough_2.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "bread-roll-plate-420.jpg",
+        "1080": "bread-roll-plate-1080.jpg"
+      }
+    },
+    {
+      "id": "baguette-plate",
+      "category": "sandwich",
+      "tags": [
+        "baguette",
+        "salad",
+        "deli",
+        "plate"
+      ],
+      "alt": "Sliced baguette with salad and pickled onion on a plate beside a cup of coffee",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#a48e74",
+      "photographer": "Andy Li",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork,_pistachio_and_apricot_terrine_with_sliced_baguette.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "baguette-plate-420.jpg",
+        "1080": "baguette-plate-1080.jpg"
+      }
+    },
+    {
+      "id": "bagel-salmon",
+      "category": "sandwich",
+      "tags": [
+        "bagel",
+        "salmon",
+        "sesame"
+      ],
+      "alt": "A sesame bagel filled with smoked salmon on checked paper",
+      "orientation": "portrait",
+      "width": 1920,
+      "height": 2560,
+      "avg": "#7e726f",
+      "photographer": "Funknendai",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montreal_bagel_with_lox.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "bagel-salmon-420.jpg",
+        "1080": "bagel-salmon-1080.jpg"
+      }
+    },
+    {
+      "id": "egg-salad-sandwich",
+      "category": "sandwich",
+      "tags": [
+        "egg",
+        "sandwich",
+        "white bread"
+      ],
+      "alt": "Egg salad sandwiches cut in halves on a white plate",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1275,
+      "avg": "#bda07f",
+      "photographer": "Ocdp",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_Sandwich_001.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "egg-salad-sandwich-420.jpg",
+        "1080": "egg-salad-sandwich-1080.jpg"
+      }
+    },
+    {
+      "id": "rye-cheese-toast",
+      "category": "sandwich",
+      "tags": [
+        "rye",
+        "cheese",
+        "toast",
+        "plate"
+      ],
+      "alt": "A rye bread sandwich cut in half on a patterned plate with a glass of milk",
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1440,
+      "avg": "#9c9589",
+      "photographer": "Miscellaneous contributor",
+      "provider": "wikimedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheese_Sandwich_with_Rye_Bread.jpg",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "verifiedAt": "2026-12-10",
+      "variants": {
+        "420": "rye-cheese-toast-420.jpg",
+        "1080": "rye-cheese-toast-1080.jpg"
+      }
+    }
+  ]
+}

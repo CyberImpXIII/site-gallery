@@ -1,0 +1,33 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/wren-rye-cafe/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/wren-rye-cafe/_next/static/chunks/3j_p8dh7pz6-k.js"
+e:"/site-gallery/wren-rye-cafe/_next/static/chunks/0ywrnh0yh179y.js"
+f:I[8898,["$4","$d","$e"],"DemoForm"]
+10:I[10355,["$4","$d","$e"],"EnquiryForm"]
+11:I[10355,["$4","$d","$e"],"NewsletterForm"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section","textBlock-0",{"className":"block block--textBlock","style":{},"children":["$","div",null,{"className":"container text-block text-block--center","children":[["$","p",null,{"className":"eyebrow eyebrow--rule","children":"Write to us"}],["$","h1",null,{"className":"display display--lg","children":"Say good morning"}],[["$","p","0",{"children":"For group orders and gatherings, the forms on those pages reach the right person sooner. For everything else, write here."}]],null]}]}],["$","section","enquiryForm-1",{"className":"block block--enquiryForm","style":{},"children":["$","div",null,{"className":"container enquiry","children":[["$","header",null,{"className":"enquiry__head","children":[["$","h2",null,{"className":"display display--lg","children":"Send a message"}],["$","p",null,{"children":"Someone reads every message, usually the same day."}]]}],["$","$Lf",null,{"children":["$","$L10",null,{"kind":"contact","fields":[{"name":"name","label":"Name","autoComplete":"name","maxLength":200,"required":true},{"name":"email","label":"Email","type":"email","autoComplete":"email","maxLength":200,"required":true},{"name":"message","label":"Message","type":"textarea","wide":true,"required":true,"maxLength":5000,"rows":5}],"submitLabel":"Send"}]}]]}]}],["$","section","newsletter-2",{"className":"block block--newsletter","style":{},"children":["$","div",null,{"className":"container newsletter","children":[["$","h2",null,{"className":"display display--md","children":"The Friday letter"}],["$","p",null,{"children":"One short email a week about the case and the soup."}],["$","$Lf",null,{"children":["$","$L11",null,{"source":"newsletter block","askName":true,"buttonLabel":"Add me to the list"}]}]]}]}]],[["$","script","script-0",{"src":"/site-gallery/wren-rye-cafe/_next/static/chunks/0ywrnh0yh179y.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"contact","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"pages","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Write to us | Wren & Rye"}],["$","meta","1",{"name":"description","content":"Send Wren & Rye a message. Placeholder copy."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Write to us | Wren & Rye"}],["$","meta","4",{"property":"og:description","content":"Send Wren & Rye a message. Placeholder copy."}],["$","meta","5",{"property":"og:site_name","content":"Wren & Rye"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Write to us | Wren & Rye"}],["$","meta","9",{"name":"twitter:description","content":"Send Wren & Rye a message. Placeholder copy."}],["$","link","10",{"rel":"icon","href":"/site-gallery/wren-rye-cafe/mark.svg","type":"image/svg+xml"}],["$","$L1a","11",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"8xR86HTTkBdMnzVWz88b_"}
+14:null
+1d:true
+9:300
+9:C
+1c:0
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"

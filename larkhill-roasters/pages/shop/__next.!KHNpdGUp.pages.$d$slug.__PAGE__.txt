@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/larkhill-roasters/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/larkhill-roasters/_next/static/chunks/2hj_mwqnl8cot.js"
+e:"/site-gallery/larkhill-roasters/_next/static/chunks/274imscbeedt1.js"
+f:"/site-gallery/larkhill-roasters/_next/static/chunks/3phur07rqvmwr.js"
+10:I[22016,["$4","$d","$e","$f"],""]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"page","children":[false,[["$","div","0",{"className":"block block--pageHeader","style":{},"children":["$","section",null,{"className":"page-header","children":["$","div",null,{"className":"container page-header__inner","children":[["$","p",null,{"className":"eyebrow","children":"Demo"}],["$","h1",null,{"className":"page-title","children":"No shop here"}],["$","p",null,{"className":"lede","children":"Larkhill is an invented roaster, so there is nothing to buy. On a real site this button opens the online shop."}]]}]}]}],["$","div","1",{"className":"block block--ctaBand block--bg","style":{"--block-bg":"var(--c-linen)"},"children":["$","section",null,{"className":"cta-band","children":["$","div",null,{"className":"container cta-band__row","children":[["$","div",null,{"children":[["$","h2",null,{"className":"section-heading","children":"Keep looking around"}],["$","p",null,{"className":"lede","children":"The coffees, the bar menu and the four counters are all placeholders too."}]]}],["$","$L10",null,{"className":"btn btn--filled","href":"/pages/coffee","children":"See the beans"}]]}]}]}]]]}],[["$","script","script-0",{"src":"/site-gallery/larkhill-roasters/_next/static/chunks/3phur07rqvmwr.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"shop","s":["block-library"]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"pages","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"The shop – Larkhill Coffee Roasters"}],["$","meta","1",{"name":"description","content":"There is no shop on this demo."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"The shop – Larkhill Coffee Roasters"}],["$","meta","4",{"property":"og:description","content":"There is no shop on this demo."}],["$","meta","5",{"property":"og:site_name","content":"Larkhill Coffee Roasters"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"The shop – Larkhill Coffee Roasters"}],["$","meta","9",{"name":"twitter:description","content":"There is no shop on this demo."}],["$","link","10",{"rel":"icon","href":"/site-gallery/larkhill-roasters/brand/mark.svg"}],["$","$L19","11",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"BsYZNYwgjJKerAKseAh4z"}
+13:null
+1c:true
+9:300
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

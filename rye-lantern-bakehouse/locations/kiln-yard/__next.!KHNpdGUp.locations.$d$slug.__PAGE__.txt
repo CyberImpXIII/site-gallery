@@ -1,0 +1,34 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/rye-lantern-bakehouse/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/rye-lantern-bakehouse/_next/static/chunks/0w7cgiuhkaqfr.js"
+e:"/site-gallery/rye-lantern-bakehouse/_next/static/chunks/3hnbo17e03mq3.js"
+f:I[54801,["$4","$d","$e"],"OpenNow"]
+10:I[54801,["$4","$d","$e"],"HoursTable"]
+11:I[22016,["$4","$d","$e"],""]
+12:I[5500,["$4","$d","$e"],"Image"]
+13:I[97367,["$4"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$4"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section",null,{"className":"loc-top","children":[["$","div",null,{"className":"loc-top__info","children":["$","div",null,{"className":"loc-card-info","children":[["$","h1",null,{"children":"Kiln Yard"}],["$","p",null,{"className":"loc-area","children":"North Alderbrook"}],["$","address",null,{"children":[[["$","span","0",{"children":[false,"Unit 3, Kiln Yard"]}],["$","span","1",{"children":[["$","br",null,{}],"North Alderbrook"]}]],[["$","br",null,{}],["$","a",null,{"href":"mailto:kilnyard@ryelantern.example","children":"kilnyard@ryelantern.example"}]],[["$","br",null,{}],["$","a",null,{"href":"tel:5555550191","children":"(555) 555-0191"}]]]}],[["$","h2",null,{"className":"label","children":"Opening times"}],["$","$Lf",null,{"hours":[{"day":"mon","open":"07:00","close":"14:00"},{"day":"tue","open":"07:00","close":"14:00"},{"day":"wed","open":"07:00","close":"14:00"},{"day":"thu","open":"07:00","close":"14:00"},{"day":"fri","open":"07:00","close":"14:00"},{"day":"sat","open":"08:00","close":"14:00"},{"day":"sun","closed":true}],"timeZone":"America/Los_Angeles"}],["$","$L10",null,{"hours":"$c:0:1:d:r:props:children:0:0:props:children:0:props:children:props:children:3:1:props:hours","timeZone":"America/Los_Angeles"}]],["$","p",null,{"className":"loc-note","children":"Wholesale collections from 6am by arrangement."}],["$","p",null,{"className":"loc-card-info__cta","children":["$","$L11",null,{"className":"btn","href":"/pages/order-ahead","children":"Order ahead from here"}]}]]}]}],["$","div",null,{"className":"loc-top__media","children":["$","$L12",null,{"src":"/stock/rye-loaf-cut-1080.jpg","alt":"A cut rye loaf fresh from the Kiln Yard ovens","fill":true,"sizes":"(max-width: 991px) 100vw, 50vw","priority":true}]}]]}],["$","nav",null,{"className":"loc-sub","aria-label":"On this page","children":["$","div",null,{"className":"container loc-sub__inner","children":[["$","a",null,{"href":"#about","children":"Inside"}],["$","a",null,{"href":"#dining","children":"Eat here"}],["$","$L11",null,{"href":"/pages/menu","children":"The menu"}]]}]}],["$","section",null,{"id":"about","className":"block","children":["$","div",null,{"className":"container loc-about","children":[["$","h2",null,{"children":["Inside ","Kiln Yard"]}],["$","div",null,{"className":"prose","children":[["$","p","0",{"children":"Kiln Yard is the bakehouse itself: four deck ovens, a mixing room and a bench long enough for twelve bakers. A hatch by the loading door sells whatever is not spoken for."}],["$","p","1",{"children":"The wheat flour comes from a mill twenty miles up the valley. Saturday mornings there is a bread class at the long bench."}]]}]]}]}],["$","section",null,{"id":"dining","className":"block loc-dining","children":["$","div",null,{"className":"container loc-about","children":[["$","h2",null,{"children":"Eat here"}],["$","div",null,{"className":"prose","children":[[["$","p","0",{"children":"Take-away only. There are picnic tables in the yard and a tap for refilling water bottles."}]],["$","p",null,{"children":["$","$L11",null,{"className":"link-inline","href":"/pages/menu","children":"See the menu"}]}]]}]]}]}]],[["$","script","script-0",{"src":"/site-gallery/rye-lantern-bakehouse/_next/static/chunks/3hnbo17e03mq3.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"kiln-yard","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"locations","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kiln Yard | Rye Lantern Bakehouse"}],["$","meta","1",{"name":"description","content":"Kiln Yard: Unit 3, Kiln Yard, North Alderbrook. Opening hours, address and ordering."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Kiln Yard | Rye Lantern Bakehouse"}],["$","meta","4",{"property":"og:description","content":"Kiln Yard: Unit 3, Kiln Yard, North Alderbrook. Opening hours, address and ordering."}],["$","meta","5",{"property":"og:site_name","content":"Rye Lantern Bakehouse"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Kiln Yard | Rye Lantern Bakehouse"}],["$","meta","9",{"name":"twitter:description","content":"Kiln Yard: Unit 3, Kiln Yard, North Alderbrook. Opening hours, address and ordering."}],["$","link","10",{"rel":"icon","href":"/site-gallery/rye-lantern-bakehouse/icon.svg?icon.3pzonpum8sr99.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","11",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$9"}},"a":"$@1d","u":"$@1e","b":"539NUlfFZKKu3hpWM0hcY"}
+15:null
+1e:true
+9:300
+9:C
+1d:0
+b:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

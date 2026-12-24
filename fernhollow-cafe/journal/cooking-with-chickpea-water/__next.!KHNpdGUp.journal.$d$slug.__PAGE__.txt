@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/fernhollow-cafe/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/site-gallery/fernhollow-cafe/_next/static/chunks/03eb6o_t5l70s.js"
+e:"/site-gallery/fernhollow-cafe/_next/static/chunks/44u-9oyic4vzs.js"
+f:I[5500,["$4","$d","$e"],"Image"]
+10:I[22016,["$4","$d","$e"],""]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"container post","children":[["$","header",null,{"className":"post__head","children":[["$","p",null,{"className":"post__date","children":"Jul 2026"}],["$","h1",null,{"className":"display display--lg","children":"A short guide to cooking with chickpea water"}],["$","p",null,{"className":"post__lede","children":"The liquid in the tin is the quietest hero of our pastry section. Here is what we do with it."}]]}],["$","div",null,{"className":"photo post__cover","children":["$","$Lf",null,{"className":"photo__img","src":"/site-gallery/fernhollow-cafe/stock/vegetable-rice-bowl-1080.jpg","alt":"A wide white bowl of herbed rice with red and yellow pepper and green beans","width":1080,"height":720,"sizes":"(min-width: 900px) 900px, 92vw","priority":true}]}],["$","div",null,{"className":"post__body","children":[["$","p","0",{"children":"Every week the kitchens open a few hundred tins of chickpeas, and for years we poured the liquid down the drain. Then Imani, who runs the sweets section at Orchard Yard, asked what would happen if she whipped it."}],["$","p","1",{"children":"The answer was a glossy white foam that behaves a lot like beaten egg white. It holds a peak, it folds into batter, and it bakes into a light, crisp meringue. Now it goes into the lemon pots, the almond macaroons and the tops of the Thursday pavlova."}],["$","h2","2",{"children":"How to try it at home"}],["$","p","3",{"children":"Chill the liquid first. Whip it for about ten minutes with a pinch of cream of tartar, then add sugar a spoonful at a time. If the bowl can be turned upside down without a landslide, you are done."}],["$","h2","4",{"children":"A warning"}],["$","p","5",{"children":"The foam does not like grease. Wipe the bowl with a little lemon juice before you start, and keep every drop of oil away from it."}]]}],["$","p",null,{"className":"post__back","children":["$","$L10",null,{"className":"btn btn--link","href":"/journal","children":"Back to all field notes"}]}]]}],[["$","script","script-0",{"src":"/site-gallery/fernhollow-cafe/_next/static/chunks/44u-9oyic4vzs.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"cooking-with-chickpea-water","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"journal","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"A short guide to cooking with chickpea water | Fernhollow"}],["$","meta","1",{"name":"description","content":"The liquid in the tin is the quietest hero of our pastry section. Here is what we do with it."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"A short guide to cooking with chickpea water | Fernhollow"}],["$","meta","4",{"property":"og:description","content":"The liquid in the tin is the quietest hero of our pastry section. Here is what we do with it."}],["$","meta","5",{"property":"og:site_name","content":"Fernhollow"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"A short guide to cooking with chickpea water | Fernhollow"}],["$","meta","9",{"name":"twitter:description","content":"The liquid in the tin is the quietest hero of our pastry section. Here is what we do with it."}],["$","link","10",{"rel":"icon","href":"/site-gallery/fernhollow-cafe/favicon.svg"}],["$","$L19","11",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"M8r9kXf8JFbYsVZOw6xVV"}
+13:null
+1c:true
+9:300
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"
