@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 911 >>
+stream
+BT /F2 20 Tf 64 760 Td (Ilka Marlowe) Tj ET
+BT /F1 12 Tf 64 730 Td (Software engineer, maps and field tools. Duluth, Minnesota.) Tj ET
+BT /F1 11 Tf 64 708 Td () Tj ET
+BT /F1 11 Tf 64 687 Td (This is a placeholder resume for a fictional person, made for a placeholder portfolio.) Tj ET
+BT /F1 11 Tf 64 666 Td (Replace it in the Studio: Site settings, Profile, Resume link.) Tj ET
+BT /F1 11 Tf 64 645 Td () Tj ET
+BT /F2 13 Tf 64 624 Td (Experience) Tj ET
+BT /F1 11 Tf 64 601 Td (2023 to now     Staff engineer, map platform, Tidewater Atlas) Tj ET
+BT /F1 11 Tf 64 580 Td (2019 to 2023    Senior engineer, routing tools, Quillback Freight Labs) Tj ET
+BT /F1 11 Tf 64 559 Td (2017 to 2019    Engineer, Lakehead Civic Data Co-op) Tj ET
+BT /F1 11 Tf 64 538 Td (2016            Field-data intern, Northpine Survey Group) Tj ET
+BT /F1 11 Tf 64 517 Td (2014 to 2016    Student developer, Arrowhead College Map Lab) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001213 00000 n 
+0000001283 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1358
+%%EOF

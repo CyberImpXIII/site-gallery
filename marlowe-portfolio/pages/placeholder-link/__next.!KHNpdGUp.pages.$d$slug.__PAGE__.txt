@@ -1,0 +1,28 @@
+3:"$Sreact.fragment"
+4:"/site-gallery/marlowe-portfolio/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:I[97367,["$4"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$4"],"$13"]
+15:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"deck","children":[["$","section","textBlock-0",{"className":"block block--textBlock","style":{},"children":["$","div",null,{"className":"section text-block text-block--left","children":[["$","p",null,{"className":"eyebrow","children":"Demo"}],["$","div",null,{"className":"section-head section-head--page","children":["$undefined",["$","h1",null,{"className":"display page-title","children":"Nothing behind this link"}]]}],["$","div",null,{"className":"prose prose--lead","children":[["$","p","0",{"children":"You followed a link to an invented project, employer or article. None of them exist, so this demo stops here."}],["$","p","1",{"children":"Use the menu, or your browser's back button, to carry on."}]]}],"$undefined"]}]}]]}],[["$","script","script-0",{"src":"/site-gallery/marlowe-portfolio/_next/static/chunks/32s0p79nhionm.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"placeholder-link","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"pages","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Placeholder link | Ilka Marlowe"}],["$","meta","1",{"name":"description","content":"Where the invented links of this demo lead."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Placeholder link | Ilka Marlowe"}],["$","meta","4",{"property":"og:description","content":"Where the invented links of this demo lead."}],["$","meta","5",{"property":"og:site_name","content":"Ilka Marlowe"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Placeholder link | Ilka Marlowe"}],["$","meta","9",{"name":"twitter:description","content":"Where the invented links of this demo lead."}],["$","link","10",{"rel":"icon","href":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Radio%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23050507%22%2F%3E%3Cg%20transform%3D%22translate(12.80%2012.80)%20scale(1.6000)%22%20fill%3D%22none%22%20stroke%3D%22%2319f0ff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M16.247%207.761a6%206%200%200%201%200%208.478%22%2F%3E%3Cpath%20d%3D%22M19.075%204.933a10%2010%200%200%201%200%2014.134%22%2F%3E%3Cpath%20d%3D%22M4.925%2019.067a10%2010%200%200%201%200-14.134%22%2F%3E%3Cpath%20d%3D%22M7.753%2016.239a6%206%200%200%201%200-8.478%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%222%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"}],["$","$L15","11",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$9"}},"a":"$@17","u":"$@18","b":"Mg3bF8hKZOZhqa_HIMQeF"}
+f:null
+18:true
+9:300
+9:C
+17:0
+b:"$undefined"
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"

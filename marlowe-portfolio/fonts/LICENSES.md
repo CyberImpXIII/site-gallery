@@ -1,0 +1,5 @@
+- Nunito Sans: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/nunito-sans/v/5.3.1
+- Orbitron: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/orbitron/v/5.3.1
+- Chakra Petch: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/chakra-petch/v/5.3.1
+- Space Mono: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/space-mono/v/5.3.1
+- JetBrains Mono: SIL Open Font License 1.1, https://www.npmjs.com/package/@fontsource/jetbrains-mono/v/5.3.1
